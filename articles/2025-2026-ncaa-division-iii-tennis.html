@@ -108,6 +108,16 @@
     footer a { color: var(--optic); text-decoration: none; font-weight: 600; }
 
     @media (max-width: 520px) { .btn-line { margin: 10px 0 0; } }
+
+    /* ---------- ITA Cup dropdown ---------- */
+    nav .dd { position: relative; }
+    nav .dd summary { list-style: none; cursor: pointer; color: var(--cream); font-weight: 600; font-size: 1rem; padding: 8px 14px; border-radius: 999px; }
+    nav .dd summary::-webkit-details-marker { display: none; }
+    nav .dd summary::after { content: " ▾"; font-size: 0.8em; }
+    nav .dd summary:hover, nav .dd[open] summary { background: rgba(255,255,255,0.14); }
+    nav .dd summary.current { background: rgba(217,224,33,0.18); color: var(--optic); }
+    nav .dd-menu { position: absolute; top: calc(100% + 6px); left: 0; z-index: 20; min-width: 170px; display: flex; flex-direction: column; gap: 2px; background: var(--court-dark); border: 1px solid rgba(247,243,234,0.2); border-radius: 12px; padding: 6px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+    nav .dd-menu a { border-radius: 8px; padding: 8px 12px; white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -119,7 +129,13 @@
       <nav>
         <a href="../#articles">Articles</a>
         <a href="../trophy-case.html">Trophy Case</a>
-        <a href="../ita-cup-draw.html">ITA Cup Draw</a>
+        <details class="dd">
+          <summary>ITA Cup Draw</summary>
+          <div class="dd-menu">
+            <a href="../ita-cup-draw.html">Men’s Singles</a>
+            <a href="../ita-cup-doubles.html">Men’s Doubles</a>
+          </div>
+        </details>
         <a href="../regionals.html">Regionals Map</a>
       </nav>
     </div>
@@ -174,5 +190,11 @@
 
   <script data-goatcounter="https://the3rdsetblog.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+  <script>
+    // Close the ITA Cup menu when clicking anywhere else
+    document.addEventListener("click", function (e) {
+      document.querySelectorAll("nav details.dd[open]").forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+    });
+  </script>
 </body>
 </html>
