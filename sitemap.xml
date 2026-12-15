@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://the3rdsetblog.github.io/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://the3rdsetblog.github.io/regionals.html</loc>
@@ -15,5 +15,37 @@
   <url>
     <loc>https://the3rdsetblog.github.io/ita-cup-draw.html</loc>
     <lastmod>2026-10-23</lastmod>
+  </url>
+  <url>
+    <loc>https://the3rdsetblog.github.io/ita-cup-doubles.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://the3rdsetblog.github.io/articles/hidden-gems-of-d3-the-tennis-players.html</loc>
+    <lastmod>2026-09-09</lastmod>
+  </url>
+  <url>
+    <loc>https://the3rdsetblog.github.io/articles/way-too-early-predictions-diii-mens.html</loc>
+    <lastmod>2026-08-19</lastmod>
+  </url>
+  <url>
+    <loc>https://the3rdsetblog.github.io/articles/what-its-actually-like-to-play-diii.html</loc>
+    <lastmod>2026-07-22</lastmod>
+  </url>
+  <url>
+    <loc>https://the3rdsetblog.github.io/articles/the-ita-got-it-wrong-our-2026-diii.html</loc>
+    <lastmod>2026-07-08</lastmod>
+  </url>
+  <url>
+    <loc>https://the3rdsetblog.github.io/articles/the-state-of-diii-mens-tennis-conferences.html</loc>
+    <lastmod>2026-06-24</lastmod>
+  </url>
+  <url>
+    <loc>https://the3rdsetblog.github.io/articles/2025-2026-ncaa-division-iii-tennis.html</loc>
+    <lastmod>2026-06-10</lastmod>
+  </url>
+  <url>
+    <loc>https://the3rdsetblog.github.io/articles/welcome-to-the-third-set-blog.html</loc>
+    <lastmod>2026-06-09</lastmod>
   </url>
 </urlset>

@@ -83,6 +83,22 @@
 
     footer { background: var(--court-dark); color: #bfd2c4; padding: 28px 0; font-size: 0.9rem; text-align: center; }
     footer a { color: var(--optic); text-decoration: none; font-weight: 600; }
+
+    /* ---------- ITA Cup dropdown ---------- */
+    nav .dd { position: relative; }
+    nav .dd summary { list-style: none; cursor: pointer; color: var(--cream); font-weight: 600; font-size: 1rem; padding: 8px 14px; border-radius: 999px; }
+    nav .dd summary::-webkit-details-marker { display: none; }
+    nav .dd summary::after { content: " ▾"; font-size: 0.8em; }
+    nav .dd summary:hover, nav .dd[open] summary { background: rgba(255,255,255,0.14); }
+    nav .dd summary.current { background: rgba(217,224,33,0.18); color: var(--optic); }
+    nav .dd-menu { position: absolute; top: calc(100% + 6px); left: 0; z-index: 20; min-width: 170px; display: flex; flex-direction: column; gap: 2px; background: var(--court-dark); border: 1px solid rgba(247,243,234,0.2); border-radius: 12px; padding: 6px; box-shadow: 0 10px 24px rgba(0,0,0,0.3); }
+    nav .dd-menu a { border-radius: 8px; padding: 8px 12px; white-space: nowrap; }
+
+    /* ---------- Singles / doubles switch ---------- */
+    .tabs { display: flex; justify-content: center; gap: 6px; margin: 0 auto 22px; }
+    .tabs a { text-decoration: none; font-weight: 700; padding: 9px 20px; border-radius: 999px; border: 2px solid var(--court); color: var(--court); }
+    .tabs a:hover { background: rgba(23,64,44,0.08); }
+    .tabs a.on { background: var(--court); color: var(--cream); }
   </style>
 </head>
 <body>
@@ -94,7 +110,13 @@
       <nav>
         <a href="./#articles">Articles</a>
         <a href="trophy-case.html">Trophy Case</a>
-        <a class="current" href="ita-cup-draw.html" aria-current="page">ITA Cup Draw</a>
+        <details class="dd">
+          <summary class="current">ITA Cup Draw</summary>
+          <div class="dd-menu">
+            <a class="current" aria-current="page" href="ita-cup-draw.html">Men’s Singles</a>
+            <a href="ita-cup-doubles.html">Men’s Doubles</a>
+          </div>
+        </details>
         <a href="regionals.html">Regionals Map</a>
       </nav>
     </div>
@@ -109,6 +131,7 @@
   </section>
 
   <div class="wrap">
+    <div class="tabs"><a class="on" aria-current="page" href="ita-cup-draw.html">Men’s Singles</a><a href="ita-cup-doubles.html">Men’s Doubles</a></div>
     <div class="board">
       <div class="board-head">
         <div class="title">DIII Men’s Singles</div>
@@ -177,5 +200,11 @@
 
   <script data-goatcounter="https://the3rdsetblog.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+  <script>
+    // Close the ITA Cup menu when clicking anywhere else
+    document.addEventListener("click", function (e) {
+      document.querySelectorAll("nav details.dd[open]").forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+    });
+  </script>
 </body>
 </html>
