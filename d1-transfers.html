@@ -126,6 +126,12 @@
     .tcard ul { list-style: none; border-top: 1px solid var(--sage-line); padding-top: 10px; display: flex; flex-direction: column; gap: 6px; }
     .tcard li { font-size: 0.95rem; color: #dbe7de; padding-left: 18px; position: relative; }
     .tcard li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 7px; height: 7px; border-radius: 50%; background: var(--optic); }
+    .tcard h2 { font-size: 1.9rem; margin-bottom: 4px; }
+    .school { display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--sage-line); padding-top: 10px; }
+    .logo-badge { flex: none; width: 52px; height: 52px; border-radius: 12px; background: #fffdf8; display: grid; place-items: center; }
+    .logo-badge img { width: 40px; height: 40px; object-fit: contain; }
+    .school .lbl { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage-text); }
+    .school .sn { display: block; font-weight: 700; font-size: 1.05rem; color: var(--cream); }
     .why { max-width: 760px; margin: 0 auto 30px; background: #fffdf8; border: 1px solid #e8e2d3; border-left: 5px solid var(--gold); border-radius: 12px; padding: 26px 28px; }
     .why h2 { color: var(--court-dark); font-size: 1.6rem; margin-bottom: 10px; }
     .why p { margin-bottom: 12px; font-size: 1.05rem; }
@@ -162,100 +168,63 @@
     <div class="wrap">
       <span class="kicker">The transfer portal</span>
       <h1>From D1 to D3</h1>
-      <p>More Division I players are finding a new home in Division III tennis. Here are some of the recent transfers, where they started and where they play now.</p>
+      <p>More Division I players are finding a new home in Division III tennis. Here are some of the recent transfers: where they play now, and the D1 program they came from.</p>
     </div>
   </section>
 
   <div class="wrap">
     <div class="tgrid">
       <article class="tcard">
-        <div class="photo"><img src="images/transfers/alexander-ekstrand.jpg" alt="Alexander Ekstrand" width="480" height="600" loading="lazy"></div>
+        <div class="photo"><img src="images/transfers/alexander-ekstrand.jpg" alt="Alexander Ekstrand" width="480" height="600"></div>
         <div class="tbody">
-          <div class="move"><span class="from">Purdue</span><span class="arrow">→</span><span class="to">UChicago</span></div>
-          <h2>Alexander<br>Ekstrand</h2>
-          <div class="tmeta">Senior · Delray Beach, Fla.</div>
-          <ul>
-            <li>Played his freshman year at Purdue, then transferred to UChicago</li>
-            <li>Two-time ITA All-American (2025, 2026)</li>
-            <li>UChicago team MVP in 2025</li>
-          </ul>
+          <h2>Alexander Ekstrand</h2>
+          <div class="school"><span class="logo-badge"><img src="images/logos/uchicago.png" alt="" width="40" height="40"></span><span><span class="lbl">Now</span><span class="sn">UChicago</span></span></div>
+          <div class="school"><span class="logo-badge"><img src="images/logos/purdue.png" alt="" width="40" height="40"></span><span><span class="lbl">Previously (D1)</span><span class="sn">Purdue</span></span></div>
         </div>
       </article>
       <article class="tcard">
-        <div class="photo"><img src="images/transfers/markus-ekstrand.jpg" alt="Markus Ekstrand" width="480" height="600" loading="lazy"></div>
+        <div class="photo"><img src="images/transfers/markus-ekstrand.jpg" alt="Markus Ekstrand" width="480" height="600"></div>
         <div class="tbody">
-          <div class="move"><span class="from">Miami (FL)</span><span class="arrow">→</span><span class="to">UChicago</span></div>
-          <h2>Markus<br>Ekstrand</h2>
-          <div class="tmeta">Senior · Delray Beach, Fla.</div>
-          <ul>
-            <li>Joined Miami as a freshman in 2023</li>
-            <li>Transferred to UChicago to team up with his brother Alexander</li>
-            <li>Plays doubles alongside Alexander for the defending national champions</li>
-          </ul>
+          <h2>Markus Ekstrand</h2>
+          <div class="school"><span class="logo-badge"><img src="images/logos/uchicago.png" alt="" width="40" height="40"></span><span><span class="lbl">Now</span><span class="sn">UChicago</span></span></div>
+          <div class="school"><span class="logo-badge"><img src="images/logos/miami.png" alt="" width="40" height="40"></span><span><span class="lbl">Previously (D1)</span><span class="sn">Miami (FL)</span></span></div>
         </div>
       </article>
       <article class="tcard">
-        <div class="photo"><img src="images/transfers/michael-choi.jpg" alt="Michael Choi" width="480" height="600" loading="lazy"></div>
+        <div class="photo"><img src="images/transfers/michael-choi.jpg" alt="Michael Choi" width="480" height="600"></div>
         <div class="tbody">
-          <div class="move"><span class="from">Air Force</span><span class="arrow">→</span><span class="to">UChicago</span></div>
-          <h2>Michael<br>Choi</h2>
-          <div class="tmeta">Senior · Warrenville, Ill.</div>
-          <ul>
-            <li>Played on Air Force’s team before transferring to UChicago</li>
-            <li>Second Team All-UAA in singles in 2025</li>
-            <li>Part of UChicago’s 2026 national championship team</li>
-          </ul>
+          <h2>Michael Choi</h2>
+          <div class="school"><span class="logo-badge"><img src="images/logos/uchicago.png" alt="" width="40" height="40"></span><span><span class="lbl">Now</span><span class="sn">UChicago</span></span></div>
+          <div class="school"><span class="logo-badge"><img src="images/logos/airforce.png" alt="" width="40" height="40"></span><span><span class="lbl">Previously (D1)</span><span class="sn">Air Force</span></span></div>
         </div>
       </article>
       <article class="tcard">
-        <div class="photo"><img src="images/transfers/shrikeshav-murugesan.jpg" alt="Shrikeshav Murugesan" width="480" height="600" loading="lazy"></div>
+        <div class="photo"><img src="images/transfers/shrikeshav-murugesan.jpg" alt="Shrikeshav Murugesan" width="480" height="600"></div>
         <div class="tbody">
-          <div class="move"><span class="from">Penn State</span><span class="arrow">→</span><span class="to">UChicago</span></div>
-          <h2>Shrikeshav<br>Murugesan</h2>
-          <div class="tmeta">Junior · Edison, N.J.</div>
-          <ul>
-            <li>Started his college career at Penn State</li>
-            <li>Transferred to UChicago</li>
-            <li>Part of UChicago’s 2026 national championship team</li>
-          </ul>
+          <h2>Shrikeshav Murugesan</h2>
+          <div class="school"><span class="logo-badge"><img src="images/logos/uchicago.png" alt="" width="40" height="40"></span><span><span class="lbl">Now</span><span class="sn">UChicago</span></span></div>
+          <div class="school"><span class="logo-badge"><img src="images/logos/pennstate.png" alt="" width="40" height="40"></span><span><span class="lbl">Previously (D1)</span><span class="sn">Penn State</span></span></div>
         </div>
       </article>
       <article class="tcard">
-        <div class="photo"><img src="images/transfers/mitchell-deames.jpg" alt="Mitchell Deames" width="480" height="600" loading="lazy"></div>
+        <div class="photo"><img src="images/transfers/mitchell-deames.jpg" alt="Mitchell Deames" width="480" height="600"></div>
         <div class="tbody">
-          <div class="move"><span class="from">Vanderbilt</span><span class="arrow">→</span><span class="to">Emory</span></div>
-          <h2>Mitchell<br>Deames</h2>
-          <div class="tmeta">Graduate student · Charleston, S.C.</div>
-          <ul>
-            <li>Played in the SEC at Vanderbilt and made the 2023–24 All-SEC Academic Honor Roll</li>
-            <li>Graduate transfer to Emory for 2026–27</li>
-            <li>Reached the 2026 ITA Cup doubles final with Juno Pethe</li>
-          </ul>
+          <h2>Mitchell Deames</h2>
+          <div class="school"><span class="logo-badge"><img src="images/logos/emory.png" alt="" width="40" height="40"></span><span><span class="lbl">Now</span><span class="sn">Emory</span></span></div>
+          <div class="school"><span class="logo-badge"><img src="images/logos/vanderbilt.png" alt="" width="40" height="40"></span><span><span class="lbl">Previously (D1)</span><span class="sn">Vanderbilt</span></span></div>
         </div>
       </article>
       <article class="tcard">
-        <div class="photo"><img src="images/transfers/adam-stavrakas.jpg" alt="Adam Stavrakas" width="480" height="600" loading="lazy"></div>
+        <div class="photo"><img src="images/transfers/adam-stavrakas.jpg" alt="Adamantios Stavrakas" width="480" height="600"></div>
         <div class="tbody">
-          <div class="move"><span class="from">Bucknell</span><span class="arrow">→</span><span class="to">Johns Hopkins</span></div>
-          <h2>Adam<br>Stavrakas</h2>
-          <div class="tmeta">Graduate student · Athens, Greece</div>
-          <ul>
-            <li>Led Bucknell to the 2025 Patriot League title as tournament MVP, and was named First Team All-Patriot League</li>
-            <li>Went 62-14 in singles and 48-26 in doubles at Bucknell</li>
-            <li>Won the 2026 ITA Southeast Regional singles title, then reached the ITA Cup quarterfinals as the No. 2 seed</li>
-          </ul>
+          <h2>Adamantios Stavrakas</h2>
+          <div class="school"><span class="logo-badge"><img src="images/logos/jhu.png" alt="" width="40" height="40"></span><span><span class="lbl">Now</span><span class="sn">Johns Hopkins</span></span></div>
+          <div class="school"><span class="logo-badge"><img src="images/logos/bucknell.png" alt="" width="40" height="40"></span><span><span class="lbl">Previously (D1)</span><span class="sn">Bucknell</span></span></div>
         </div>
       </article>
     </div>
 
-    <section class="why" aria-labelledby="why-title">
-      <h2 id="why-title">Why D1 players are moving to D3</h2>
-      <p>Division I men’s tennis now caps rosters at 10 players. With fewer spots to go around, more D1 players are looking for somewhere else to compete, and Division III is catching them.</p>
-      <p>For a lot of them, it isn’t a step down. A player who sat at the end of a D1 lineup can step into a D3 lineup and play every match, at the top of the order, for a team chasing a national title. There’s something to be said for feeling like you actually contribute to your team.</p>
-      <p>We wrote more about what the roster cap means for D3 in our <a href="articles/2025-2026-ncaa-division-iii-tennis.html">2025–26 season recap</a>.</p>
-    </section>
-
-    <p class="source">Player details via <a href="https://athletics.uchicago.edu/sports/mens-tennis/roster">UChicago</a>, <a href="https://emoryathletics.com/sports/mens-tennis/roster/mitchell-deames/10684">Emory</a>, <a href="https://hopkinssports.com/sports/mens-tennis/roster">Johns Hopkins</a>, <a href="https://bucknellbison.com/news/2026/7/13/mens-tennis-mens-tennis-named-ita-all-academic-team-robinson-stavrakas-ita-scholar-athletes">Bucknell</a>, <a href="https://vucommodores.com/roster/mitchell-deames/">Vanderbilt</a> and <a href="https://miamihurricanes.com/news/2023/06/23/burdet-and-melnic-join-m-tennis-program">Miami</a> Athletics. Photos via team athletics websites.</p>
+    <p class="source">Rosters via <a href="https://athletics.uchicago.edu/sports/mens-tennis/roster">UChicago</a>, <a href="https://emoryathletics.com/sports/mens-tennis/roster/mitchell-deames/10684">Emory</a>, <a href="https://hopkinssports.com/sports/mens-tennis/roster">Johns Hopkins</a>, <a href="https://bucknellbison.com/news/2026/7/13/mens-tennis-mens-tennis-named-ita-all-academic-team-robinson-stavrakas-ita-scholar-athletes">Bucknell</a>, <a href="https://vucommodores.com/roster/mitchell-deames/">Vanderbilt</a> and <a href="https://miamihurricanes.com/news/2023/06/23/burdet-and-melnic-join-m-tennis-program">Miami</a> Athletics. Photos via team athletics websites. School logos are trademarks of their schools.</p>
   </div>
 
   <footer>
