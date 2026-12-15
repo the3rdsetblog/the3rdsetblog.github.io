@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Trophy Case — The 3rd Set Blog</title>
-  <meta name="description" content="The Trophy Case: The 3rd Set's home for Division III tennis champions, including the 2026 ITA Cup champions: Alex Feies (Carnegie Mellon) in singles, Chase Kelley and Jesse Yang (UChicago) in doubles.">
+  <meta name="description" content="The Trophy Case: The 3rd Set's home for Division III tennis champions, including the 2026 ITA Cup champions and finalists: Alex Feies (Carnegie Mellon) and Garv Bahl (Tufts) in singles, Chase Kelley and Jesse Yang (UChicago) and Juno Pethe and Mitchell Deames (Emory) in doubles.">
   <link rel="canonical" href="https://the3rdsetblog.github.io/trophy-case.html">
 
   <meta property="og:type" content="article">
@@ -86,6 +86,15 @@
     footer { background: var(--court-dark); color: #bfd2c4; padding: 28px 0; font-size: 0.9rem; text-align: center; }
     footer a { color: var(--optic); text-decoration: none; font-weight: 600; }
 
+    /* ---------- Runner-up cards ---------- */
+    .trophy.runner { background: var(--sage-card); border: 1px solid var(--sage-line); max-width: 720px; margin-top: -40px; gap: 22px; }
+    .trophy.runner .event { color: #cfd8d2; }
+    .trophy.runner .name { font-size: clamp(2.8rem, 10vw, 5rem); color: #e6ece8; }
+    .trophy.runner .match { background: var(--court-dark); }
+    .trophy.runner .match .score { color: #cfd8d2; font-size: 1.9rem; }
+    .trophy.runner .match.lost .score { color: #8fa89a; }
+    .medal { display: inline-flex; align-items: center; gap: 8px; color: #cfd8d2; }
+
     /* ---------- ITA Cup dropdown ---------- */
     nav .dd { position: relative; }
     nav .dd summary { list-style: none; cursor: pointer; color: var(--cream); font-weight: 600; font-size: 1rem; padding: 8px 14px; border-radius: 999px; }
@@ -122,7 +131,7 @@
     <div class="wrap">
       <span class="kicker">The 3rd Set Presents</span>
       <h1>The Trophy Case</h1>
-      <p>Every time a Division III player or team lifts a title, they go in the case. From the 2026 ITA Cup: the men’s singles and doubles champions.</p>
+      <p>Every time a Division III player or team lifts a title, they go in the case. From the 2026 ITA Cup: the men’s singles and doubles champions, and the finalists who pushed them all the way.</p>
     </div>
   </section>
 
@@ -176,6 +185,50 @@
       <p class="source">Results via the <a href="https://wearecollegetennis.com/2026/10/19/champions-crowned-at-the-2026-ita-cup/">ITA</a> and <a href="https://athletics.cmu.edu/sports/mten/2026-27/releases/20261018i5unwz">Carnegie Mellon Athletics</a>.</p>
     </article>
 
+    <article class="trophy runner" aria-labelledby="runner-1">
+      <div class="trophy-top">
+        <div class="brand medal">
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#cfd8d2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M8.5 10 6 3h4l2 5"/><path d="M15.5 10 18 3h-4l-1.2 3"/></svg>
+          RUNNER-UP
+        </div>
+        <div class="num">FINALIST</div>
+      </div>
+
+      <div>
+        <div class="event">2026 ITA CUP · DIVISION III MEN’S SINGLES</div>
+        <h2 class="name" id="runner-1">Garv<br>Bahl</h2>
+        <div class="meta">Tufts · No. 4 Seed</div>
+      </div>
+
+      <div class="path">
+        <h2>THE ROAD TO THE FINAL</h2>
+        <div class="path-grid">
+          <div class="match">
+            <div class="round">ROUND OF 16</div>
+            <div class="opp">def. Jared Perry, Trinity (TX)</div>
+            <div class="score">6-4 7-6(8)</div>
+          </div>
+          <div class="match">
+            <div class="round">QUARTERFINAL</div>
+            <div class="opp">def. Aidan Borosko, Denison</div>
+            <div class="score">7-5 7-6(4)</div>
+          </div>
+          <div class="match">
+            <div class="round">SEMIFINAL</div>
+            <div class="opp">def. Ajay Kartik, Emory</div>
+            <div class="score">3-6 6-4 6-1</div>
+          </div>
+          <div class="match lost">
+            <div class="round">FINAL</div>
+            <div class="opp">lost to (3) Alex Feies, Carnegie Mellon</div>
+            <div class="score">3-6 3-6</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="source">Results via the <a href="https://colleges.wearecollegetennis.com/Competitions/ITA/Tournaments/draws/88FD775C-67C9-474F-B148-1AF829E0C996">ITA Cup draw</a> and <a href="https://gotuftsjumbos.com/news/2026/10/17/mens-tennis-bahl-rallies-to-advance-to-ita-cup-title-match-thanks-to-three-set-win-saturday.aspx">Tufts Athletics</a>.</p>
+    </article>
+
     <article class="trophy" aria-labelledby="champ-name-2">
       <div class="trophy-top">
         <div class="brand">
@@ -220,6 +273,50 @@
       <div class="stats">
         <div class="stat"><div class="big">2</div><div class="small">Match tiebreaks won on the way to the title</div></div>
         <div class="stat"><div class="big">Oct 18</div><div class="small">Rome, Georgia</div></div>
+      </div>
+
+      <p class="source">Results from the official 2026 ITA Cup Division III men’s doubles draw.</p>
+    </article>
+
+    <article class="trophy runner" aria-labelledby="runner-2">
+      <div class="trophy-top">
+        <div class="brand medal">
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#cfd8d2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M8.5 10 6 3h4l2 5"/><path d="M15.5 10 18 3h-4l-1.2 3"/></svg>
+          RUNNER-UP
+        </div>
+        <div class="num">FINALIST</div>
+      </div>
+
+      <div>
+        <div class="event">2026 ITA CUP · DIVISION III MEN’S DOUBLES</div>
+        <h2 class="name" id="runner-2">Pethe<br>&amp; Deames</h2>
+        <div class="meta">Juno Pethe &amp; Mitchell Deames · Emory · Unseeded</div>
+      </div>
+
+      <div class="path">
+        <h2>THE ROAD TO THE FINAL</h2>
+        <div class="path-grid">
+          <div class="match">
+            <div class="round">ROUND OF 16</div>
+            <div class="opp">def. Sigurdsson / Sutin, Lewis &amp; Clark</div>
+            <div class="score">6-4 6-2</div>
+          </div>
+          <div class="match">
+            <div class="round">QUARTERFINAL</div>
+            <div class="opp">def. (2) Mastrogamvrakis / Tremblay, Tufts</div>
+            <div class="score">6-4 6-7(1) [10-7]</div>
+          </div>
+          <div class="match">
+            <div class="round">SEMIFINAL</div>
+            <div class="opp">def. (4) Kartik / Nieder, Emory</div>
+            <div class="score">6-4 6-4</div>
+          </div>
+          <div class="match lost">
+            <div class="round">FINAL</div>
+            <div class="opp">lost to Kelley / Yang, UChicago</div>
+            <div class="score">6-7(4) 5-7</div>
+          </div>
+        </div>
       </div>
 
       <p class="source">Results from the official 2026 ITA Cup Division III men’s doubles draw.</p>
