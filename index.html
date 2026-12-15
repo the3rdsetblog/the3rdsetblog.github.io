@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The 3rd Set Blog — Division III Tennis Coverage</title>
-  <meta name="description" content="The 3rd Set Blog covers the stories, rivalries, rankings, and culture of NCAA Division III tennis. Built by former D3 players for the D3 community.">
+  <title>The 3rd Set Blog — DIII Tennis Blog: Division III Tennis News, Rankings &amp; Analysis</title>
+  <meta name="description" content="The 3rd Set Blog is a Division III (DIII / D3) tennis blog covering NCAA DIII men's tennis rankings, recaps, awards, ITA regionals and the culture of college tennis. Built by former D3 players.">
   <meta name="keywords" content="Division III tennis, D3 tennis, DIII tennis, college tennis, NCAA tennis, NESCAC tennis, ITA rankings, D3 tennis blog">
   <link rel="canonical" href="https://the3rdsetblog.github.io/">
 
@@ -24,7 +24,9 @@
     "@type": "Blog",
     "name": "The 3rd Set Blog",
     "description": "Covering the stories, rivalries, rankings, and culture of NCAA Division III tennis.",
-    "url": "https://the3rdsetblog.substack.com",
+    "url": "https://the3rdsetblog.github.io/",
+    "inLanguage": "en",
+    "about": ["Division III tennis", "NCAA Division III men's tennis", "College tennis"],
     "sameAs": ["https://www.instagram.com/the3rdsetblog", "https://the3rdsetblog.substack.com"]
   }
   </script>
@@ -234,6 +236,16 @@
       color: var(--gold);
     }
     .card h3 { font-size: 1.28rem; line-height: 1.3; color: var(--court-dark); }
+    .card h3 a { text-decoration: none; }
+    .card h3 a:hover { text-decoration: underline; text-decoration-color: var(--gold); }
+
+    /* ---------- D3 tennis explainer ---------- */
+    .explain-intro { max-width: 70ch; color: var(--ink-soft); font-size: 1.05rem; margin-bottom: 24px; }
+    .explain-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    @media (max-width: 720px) { .explain-grid { grid-template-columns: 1fr; } }
+    .explain-grid > div { background: var(--paper); border: 1px solid var(--chalk); border-left: 5px solid var(--gold); border-radius: 12px; padding: 22px; }
+    .explain-grid h3 { font-size: 1.15rem; color: var(--court-dark); margin-bottom: 8px; }
+    .explain-grid p { color: var(--ink-soft); font-size: 0.98rem; }
     .card p { color: var(--ink-soft); font-size: 0.98rem; flex-grow: 1; }
     .card .btn { align-self: flex-start; padding: 10px 22px; font-size: 0.95rem; }
 
@@ -339,7 +351,7 @@
         <div class="card featured">
           <span class="badge">Interactive</span>
           <span class="date">Fall 2026 · ITA Regionals</span>
-          <h3>ITA Men’s Fall 2026 Regionals: Every Host Site on One Map</h3>
+          <h3><a href="regionals.html">ITA Men’s Fall 2026 Regionals: Every Host Site on One Map</a></h3>
           <p>From Whitman to Middlebury, explore an animated map of all nine host sites for this fall’s ITA Division III Men’s Regional Championships.</p>
           <a class="btn btn-gold" href="regionals.html">Explore the map →</a>
         </div>
@@ -347,49 +359,49 @@
         <div class="card">
           <span class="badge">New</span>
           <span class="date">September 9, 2026</span>
-          <h3>Hidden Gems of D3: The Tennis Players Who Went Pro</h3>
+          <h3><a href="articles/hidden-gems-of-d3-the-tennis-players.html">Hidden Gems of D3: The Tennis Players Who Went Pro</a></h3>
           <p>From Eric Butorac’s run to an Australian Open doubles final to James Hopper’s record-breaking career at Case Western, the D3 players who proved this level can launch a pro career.</p>
           <a class="btn btn-green" href="https://the3rdsetblog.substack.com/p/hidden-gems-of-d3-the-tennis-players">Read article →</a>
         </div>
 
         <div class="card">
           <span class="date">August 19, 2026</span>
-          <h3>Way Too Early Predictions: DIII Men’s Tennis Top 15 Rankings for 2026–2027</h3>
+          <h3><a href="articles/way-too-early-predictions-diii-mens.html">Way Too Early Predictions: DIII Men’s Tennis Top 15 Rankings for 2026–2027</a></h3>
           <p>Our first look at next season: the top 15 teams entering 2026–27, with roster changes, recruiting additions, and each program’s outlook.</p>
           <a class="btn btn-green" href="https://the3rdsetblog.substack.com/p/way-too-early-predictions-diii-mens">Read article →</a>
         </div>
 
         <div class="card">
           <span class="date">July 22, 2026</span>
-          <h3>What It’s Actually Like to Play DIII Tennis</h3>
+          <h3><a href="articles/what-its-actually-like-to-play-diii.html">What It’s Actually Like to Play DIII Tennis</a></h3>
           <p>People assume DIII is low-level competition because it doesn’t carry the visibility or aura of D1 programs. Here’s the reality from inside the locker room.</p>
           <a class="btn btn-green" href="https://the3rdsetblog.substack.com/p/what-its-actually-like-to-play-diii">Read article →</a>
         </div>
 
         <div class="card">
           <span class="date">July 8, 2026</span>
-          <h3>The ITA Got It Wrong: Our 2026 DIII Men’s Tennis Awards</h3>
+          <h3><a href="articles/the-ita-got-it-wrong-our-2026-diii.html">The ITA Got It Wrong: Our 2026 DIII Men’s Tennis Awards</a></h3>
           <p>Every year the ITA hands out national awards. This year, we think they missed. Our picks for who actually deserved the hardware.</p>
           <a class="btn btn-green" href="https://the3rdsetblog.substack.com/p/the-ita-got-it-wrong-our-2026-diii">Read article →</a>
         </div>
 
         <div class="card">
           <span class="date">June 24, 2026</span>
-          <h3>The State of DIII Men’s Tennis: Conferences, Coaches, and a Changing Landscape</h3>
+          <h3><a href="articles/the-state-of-diii-mens-tennis-conferences.html">The State of DIII Men’s Tennis: Conferences, Coaches, and a Changing Landscape</a></h3>
           <p>The decline of the NESCAC, coaching moves, and the shifting balance of power across the country.</p>
           <a class="btn btn-green" href="https://the3rdsetblog.substack.com/p/the-state-of-diii-mens-tennis-conferences">Read article →</a>
         </div>
 
         <div class="card">
           <span class="date">June 10, 2026</span>
-          <h3>2025–2026 NCAA Division III Tennis Season Recap</h3>
+          <h3><a href="articles/2025-2026-ncaa-division-iii-tennis.html">2025–2026 NCAA Division III Tennis Season Recap</a></h3>
           <p>University of Chicago wins it all. UChicago’s championship run, Advik Mareedu’s legacy, and everything that defined the season.</p>
           <a class="btn btn-green" href="https://the3rdsetblog.substack.com/p/2025-2026-ncaa-division-iii-tennis">Read article →</a>
         </div>
 
         <div class="card">
           <span class="date">June 9, 2026</span>
-          <h3>Welcome to The 3rd Set Blog!</h3>
+          <h3><a href="articles/welcome-to-the-third-set-blog.html">Welcome to The 3rd Set Blog!</a></h3>
           <p>Who we are, why we started this, and what we’re building: a real home for the D3 tennis conversation.</p>
           <a class="btn btn-green" href="https://the3rdsetblog.substack.com/p/welcome-to-the-third-set-blog">Read article →</a>
         </div>
@@ -420,6 +432,34 @@
             <li>The culture and stories of D3 tennis</li>
             <li>Predictions, debates, and whatever feels right</li>
           </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="d3-tennis">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Division III Tennis, Explained</h2>
+        <span class="rule-note">New to D3?</span>
+      </div>
+      <p class="explain-intro">The 3rd Set Blog is a DIII tennis blog: news, rankings, recaps and opinion on NCAA Division III men’s college tennis, written by former D3 players. If you’re new to the D3 tennis world, here’s the quick version.</p>
+      <div class="explain-grid">
+        <div>
+          <h3>What is Division III tennis?</h3>
+          <p>Division III is the NCAA’s largest division by number of schools. D3 programs don’t offer athletic scholarships, so players pick schools for academics and still compete at a high level. Many were nationally ranked juniors, and the best DIII teams can beat plenty of Division I programs.</p>
+        </div>
+        <div>
+          <h3>How does the season work?</h3>
+          <p>The fall is for individual events: the ITA Regional Championships at nine host sites, then the ITA Cup. The spring is the team dual-match season, with conference tournaments and the NCAA Division III Championships in May. UChicago won the 2026 men’s national title.</p>
+        </div>
+        <div>
+          <h3>How is a college tennis match scored?</h3>
+          <p>A dual match starts with three doubles matches that count for one point. Then six singles matches are worth a point each. The first team to four points wins. That’s why one match at No. 2 singles can decide a national championship.</p>
+        </div>
+        <div>
+          <h3>Which conferences do we follow?</h3>
+          <p>All of them, with a close eye on the NESCAC, the UAA, the SCIAC, the Liberty League and the Centennial, home to many of the top-ranked teams in the ITA Division III rankings. Read about the shifting balance of power in our <a href="articles/the-state-of-diii-mens-tennis-conferences.html">State of DIII Men’s Tennis</a>.</p>
         </div>
       </div>
     </div>
