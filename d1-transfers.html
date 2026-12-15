@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>From D1 to D3: Division I Tennis Transfers in DIII — The 3rd Set Blog</title>
-  <meta name="description" content="The Division I tennis players transferring to Division III: Alexander and Markus Ekstrand (UChicago), Mitchell Deames (Emory) and Adam Stavrakas (Johns Hopkins), and why the D1 roster cap is sending more players to D3.">
+  <meta name="description" content="The Division I tennis players transferring to Division III: Alexander and Markus Ekstrand and Shrikeshav Murugesan (UChicago), Mitchell Deames (Emory) and Adam Stavrakas (Johns Hopkins), and why the D1 roster cap is sending more players to D3.">
   <link rel="canonical" href="https://the3rdsetblog.github.io/d1-transfers.html">
 
   <meta property="og:type" content="article">
@@ -109,18 +109,19 @@
     .intro { padding: 44px 0 26px; text-align: center; }
     .intro h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); color: var(--court-dark); line-height: 1.1; margin: 8px auto 12px; }
     .intro p { max-width: 62ch; margin: 0 auto; color: var(--ink-soft); font-size: 1.08rem; }
-    .tgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; max-width: 900px; margin: 0 auto 40px; }
-    @media (max-width: 720px) { .tgrid { grid-template-columns: 1fr; } }
+    .tgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin: 0 auto 40px; }
+    @media (max-width: 900px) { .tgrid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .tgrid { grid-template-columns: 1fr; max-width: 380px; } }
     .tcard { background: var(--court-dark); color: var(--cream); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 10px 26px rgba(14,43,29,0.2); }
-    .photo { aspect-ratio: 4 / 3; background: linear-gradient(135deg, var(--sage-card), var(--court)); display: grid; place-items: center; }
-    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo { aspect-ratio: 4 / 5; background: linear-gradient(135deg, var(--sage-card), var(--court)); display: grid; place-items: center; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
     .photo .initials { font-family: "Anton", Impact, sans-serif; font-size: 4rem; color: rgba(217,224,33,0.55); letter-spacing: 0.04em; }
     .tbody { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1; }
     .move { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; }
     .move .from { color: var(--sage-text); }
     .move .arrow { color: var(--optic); }
     .move .to { color: var(--optic); }
-    .tcard h2 { font-family: "Anton", Impact, sans-serif; font-weight: 400; font-size: 2.2rem; line-height: 1; text-transform: uppercase; }
+    .tcard h2 { font-family: "Anton", Impact, sans-serif; font-weight: 400; font-size: 2rem; line-height: 1; text-transform: uppercase; }
     .tmeta { color: #dbe7de; font-size: 0.95rem; }
     .tcard ul { list-style: none; border-top: 1px solid var(--sage-line); padding-top: 10px; display: flex; flex-direction: column; gap: 6px; }
     .tcard li { font-size: 0.95rem; color: #dbe7de; padding-left: 18px; position: relative; }
@@ -161,14 +162,14 @@
     <div class="wrap">
       <span class="kicker">The transfer portal</span>
       <h1>From D1 to D3</h1>
-      <p>More Division I players are finding a new home in Division III tennis. Here are some of the transfers making an impact this season.</p>
+      <p>More Division I players are finding a new home in Division III tennis. Here are some of the recent transfers, where they started and where they play now.</p>
     </div>
   </section>
 
   <div class="wrap">
     <div class="tgrid">
       <article class="tcard">
-        <div class="photo"><span class="initials" aria-hidden="true">AE</span></div>
+        <div class="photo"><img src="images/transfers/alexander-ekstrand.jpg" alt="Alexander Ekstrand" width="480" height="600" loading="lazy"></div>
         <div class="tbody">
           <div class="move"><span class="from">Purdue</span><span class="arrow">→</span><span class="to">UChicago</span></div>
           <h2>Alexander<br>Ekstrand</h2>
@@ -181,7 +182,7 @@
         </div>
       </article>
       <article class="tcard">
-        <div class="photo"><span class="initials" aria-hidden="true">ME</span></div>
+        <div class="photo"><img src="images/transfers/markus-ekstrand.jpg" alt="Markus Ekstrand" width="480" height="600" loading="lazy"></div>
         <div class="tbody">
           <div class="move"><span class="from">Miami (FL)</span><span class="arrow">→</span><span class="to">UChicago</span></div>
           <h2>Markus<br>Ekstrand</h2>
@@ -194,7 +195,20 @@
         </div>
       </article>
       <article class="tcard">
-        <div class="photo"><span class="initials" aria-hidden="true">MD</span></div>
+        <div class="photo"><img src="images/transfers/shrikeshav-murugesan.jpg" alt="Shrikeshav Murugesan" width="480" height="600" loading="lazy"></div>
+        <div class="tbody">
+          <div class="move"><span class="from">Penn State</span><span class="arrow">→</span><span class="to">UChicago</span></div>
+          <h2>Shrikeshav<br>Murugesan</h2>
+          <div class="tmeta">Junior in 2025–26 · Edison, N.J.</div>
+          <ul>
+            <li>Started his college career at Penn State</li>
+            <li>Transferred to UChicago</li>
+            <li>On the roster for UChicago’s 2026 national championship season</li>
+          </ul>
+        </div>
+      </article>
+      <article class="tcard">
+        <div class="photo"><img src="images/transfers/mitchell-deames.jpg" alt="Mitchell Deames" width="480" height="600" loading="lazy"></div>
         <div class="tbody">
           <div class="move"><span class="from">Vanderbilt</span><span class="arrow">→</span><span class="to">Emory</span></div>
           <h2>Mitchell<br>Deames</h2>
@@ -207,14 +221,14 @@
         </div>
       </article>
       <article class="tcard">
-        <div class="photo"><span class="initials" aria-hidden="true">AS</span></div>
+        <div class="photo"><img src="images/transfers/adam-stavrakas.jpg" alt="Adam Stavrakas" width="480" height="600" loading="lazy"></div>
         <div class="tbody">
           <div class="move"><span class="from">Bucknell</span><span class="arrow">→</span><span class="to">Johns Hopkins</span></div>
           <h2>Adam<br>Stavrakas</h2>
           <div class="tmeta">Graduate student · Athens, Greece</div>
           <ul>
-            <li>First Team All-Patriot League in 2025 and Patriot League tournament MVP</li>
-            <li>Left Bucknell with 76 singles wins, fourth-most in program history</li>
+            <li>Led Bucknell to the 2025 Patriot League title as tournament MVP, and was named First Team All-Patriot League</li>
+            <li>Went 62-14 in singles and 48-26 in doubles at Bucknell</li>
             <li>Won the 2026 ITA Southeast Regional singles title, then reached the ITA Cup quarterfinals as the No. 2 seed</li>
           </ul>
         </div>
@@ -228,7 +242,7 @@
       <p>We wrote more about what the roster cap means for D3 in our <a href="articles/2025-2026-ncaa-division-iii-tennis.html">2025–26 season recap</a>.</p>
     </section>
 
-    <p class="source">Player details via <a href="https://athletics.uchicago.edu/sports/mens-tennis/roster">UChicago</a>, <a href="https://emoryathletics.com/sports/mens-tennis/roster/mitchell-deames/10684">Emory</a>, <a href="https://hopkinssports.com/sports/mens-tennis/roster">Johns Hopkins</a>, <a href="https://bucknellbison.com/news/2026/7/13/mens-tennis-mens-tennis-named-ita-all-academic-team-robinson-stavrakas-ita-scholar-athletes">Bucknell</a>, <a href="https://vucommodores.com/roster/mitchell-deames/">Vanderbilt</a> and <a href="https://miamihurricanes.com/news/2023/06/23/burdet-and-melnic-join-m-tennis-program">Miami</a> Athletics.</p>
+    <p class="source">Player details via <a href="https://athletics.uchicago.edu/sports/mens-tennis/roster">UChicago</a>, <a href="https://emoryathletics.com/sports/mens-tennis/roster/mitchell-deames/10684">Emory</a>, <a href="https://hopkinssports.com/sports/mens-tennis/roster">Johns Hopkins</a>, <a href="https://bucknellbison.com/news/2026/7/13/mens-tennis-mens-tennis-named-ita-all-academic-team-robinson-stavrakas-ita-scholar-athletes">Bucknell</a>, <a href="https://vucommodores.com/roster/mitchell-deames/">Vanderbilt</a> and <a href="https://miamihurricanes.com/news/2023/06/23/burdet-and-melnic-join-m-tennis-program">Miami</a> Athletics. Photos via team athletics websites.</p>
   </div>
 
   <footer>
